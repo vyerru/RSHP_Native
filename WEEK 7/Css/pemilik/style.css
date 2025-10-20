@@ -1,0 +1,92 @@
+/* Style Guide untuk Role Pemilik */
+body {
+    background-color: #f8f9fa;
+    padding-top: 70px; /* Space for fixed navbar */
+}
+
+.navbar {
+    background-color: #58a2df; /* Warna biru yang lebih cerah dan ramah */
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.nav-link {
+    color: rgba(255,255,255,.85) !important;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #ffffff !important;
+}
+
+.container {
+    max-width: 1140px;
+}
+
+.page-title {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #dee2e6;
+    font-weight: 600;
+    color: #58a2df;
+    font-size: 1.1rem;
+}
+
+.card-header i {
+    margin-right: 0.5rem;
+}
+
+.table thead th {
+    background-color: #58a2df;
+    color: white;
+    font-weight: 500;
+    border: none;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(88, 162, 223, 0.07);
+}
+
+/* Styling untuk Detail Rekam Medis */
+.info-section p {
+    margin-bottom: 0.5rem;
+}
+
+.info-section h4 {
+    color: #2c3e50;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    border-left: 4px solid #58a2df;
+    padding-left: 10px;
+}
+
+/* Dashboard Cards */
+.menu-card {
+    text-decoration: none;
+    color: inherit;
+}
+.menu-card .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+.menu-card .bi {
+    font-size: 2.5rem;
+    color: #58a2df;
+}

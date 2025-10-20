@@ -1,0 +1,81 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.page-title {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #46759b;
+    color: white;
+    font-weight: 500;
+    border: none;
+}
+
+.ras-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.ras-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+}
+
+.ras-item:hover {
+    background-color: #e9ecef;
+}
+
+.ras-name {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+}
+
+.ras-name img {
+    height: 24px;
+    width: auto;
+    margin-right: 0.5rem;
+}
+
+.ras-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.btn-primary {
+    background-color: #46759b;
+    border-color: #46759b;
+}
+
+.btn-primary:hover {
+    background-color: #385d7c;
+    border-color: #385d7c;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(70, 117, 155, 0.05);
+}

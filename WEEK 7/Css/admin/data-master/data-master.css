@@ -1,0 +1,49 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.page-title {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 2px solid #f8f9fa;
+    padding: 1rem;
+}
+
+.card-title {
+    color: #46759b;
+}
+
+.card-title i {
+    margin-right: 0.5rem;
+}
+
+.list-group-item {
+    border: none;
+    padding: 0.8rem 1rem;
+    color: #495057;
+    transition: all 0.2s ease;
+}
+
+.list-group-item:hover {
+    background-color: #f8f9fa;
+    color: #46759b;
+}
+
+.list-group-item i {
+    margin-right: 0.5rem;
+    color: #46759b;
+}

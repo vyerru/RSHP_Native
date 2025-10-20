@@ -1,0 +1,20 @@
+<?php
+class Respon {
+    private $status;
+    private $message;
+    private $data;
+
+    public function __construct($status, $message, $data = []) {
+        $this->status = $status;
+        $this->message = $message;
+        $this->data = $data;
+    }
+
+    public function getResponse() {
+        return [
+            'status' => $this->status,
+            'message' => $this->message,
+            'data' => $this->data
+        ];
+    }
+}
